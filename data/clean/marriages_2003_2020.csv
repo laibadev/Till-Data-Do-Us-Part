@@ -1,0 +1,307 @@
+year,ceremony_type,husband_citizenship,wife_citizenship,marriage_count
+2003,Catholic,Italian,Italian,2019
+2003,Catholic,Italian,Foreign,39
+2003,Catholic,Foreign,Italian,34
+2003,Catholic,Foreign,Foreign,6
+2003,Civil,Italian,Italian,1216
+2003,Civil,Italian,Foreign,498
+2003,Civil,Foreign,Italian,195
+2003,Civil,Foreign,Foreign,253
+2003,Jehovah's Witnesses,Italian,Italian,4
+2004,Other rites,Italian,Italian,2
+2004,Catholic,Italian,Italian,1757
+2004,Catholic,Italian,Foreign,47
+2004,Catholic,Foreign,Italian,27
+2004,Catholic,Foreign,Foreign,7
+2004,Civil,Italian,Italian,1224
+2004,Civil,Italian,Foreign,514
+2004,Civil,Foreign,Italian,195
+2004,Civil,Foreign,Foreign,321
+2004,Evangelical,Italian,Italian,2
+2004,Evangelical,Foreign,Foreign,1
+2004,Jehovah's Witnesses,Italian,Italian,3
+2005,Other rites,Italian,Italian,1
+2005,Other rites,Foreign,Foreign,1
+2005,Catholic,Italian,Italian,1624
+2005,Catholic,Italian,Foreign,41
+2005,Catholic,Foreign,Italian,19
+2005,Catholic,Foreign,Foreign,12
+2005,Civil,Unknown,Unknown,1
+2005,Civil,Unknown,Italian,2
+2005,Civil,Unknown,Foreign,3
+2005,Civil,Italian,Unknown,4
+2005,Civil,Italian,Italian,1173
+2005,Civil,Italian,Foreign,569
+2005,Civil,Foreign,Unknown,3
+2005,Civil,Foreign,Italian,199
+2005,Civil,Foreign,Foreign,385
+2005,Evangelical,Italian,Italian,3
+2005,Evangelical,Foreign,Foreign,2
+2005,Jehovah's Witnesses,Italian,Italian,2
+2005,Jehovah's Witnesses,Italian,Foreign,3
+2005,Jehovah's Witnesses,Foreign,Foreign,1
+2006,Other rites,Italian,Italian,1
+2006,Catholic,Italian,Italian,1538
+2006,Catholic,Italian,Foreign,59
+2006,Catholic,Foreign,Italian,30
+2006,Catholic,Foreign,Foreign,23
+2006,Civil,Unknown,Foreign,6
+2006,Civil,Italian,Unknown,5
+2006,Civil,Italian,Italian,1187
+2006,Civil,Italian,Foreign,478
+2006,Civil,Foreign,Unknown,2
+2006,Civil,Foreign,Italian,169
+2006,Civil,Foreign,Foreign,340
+2006,Evangelical,Italian,Italian,1
+2006,Evangelical,Foreign,Italian,1
+2006,Jehovah's Witnesses,Italian,Italian,3
+2006,Jehovah's Witnesses,Foreign,Foreign,2
+2007,Other rites,Italian,Italian,1
+2007,Catholic,Unknown,Italian,1
+2007,Catholic,Italian,Italian,1455
+2007,Catholic,Italian,Foreign,53
+2007,Catholic,Foreign,Italian,28
+2007,Catholic,Foreign,Foreign,13
+2007,Civil,Unknown,Italian,7
+2007,Civil,Unknown,Foreign,7
+2007,Civil,Italian,Unknown,6
+2007,Civil,Italian,Italian,1272
+2007,Civil,Italian,Foreign,473
+2007,Civil,Foreign,Unknown,4
+2007,Civil,Foreign,Italian,217
+2007,Civil,Foreign,Foreign,414
+2007,Evangelical,Italian,Italian,1
+2007,Evangelical,Foreign,Italian,1
+2007,Jehovah's Witnesses,Italian,Italian,2
+2007,Jehovah's Witnesses,Italian,Foreign,1
+2007,Jehovah's Witnesses,Foreign,Italian,2
+2007,Jehovah's Witnesses,Foreign,Foreign,1
+2008,Other rites,Italian,Italian,4
+2008,Catholic,Italian,Italian,1280
+2008,Catholic,Italian,Foreign,54
+2008,Catholic,Foreign,Italian,18
+2008,Catholic,Foreign,Foreign,19
+2008,Civil,Unknown,Italian,2
+2008,Civil,Unknown,Foreign,1
+2008,Civil,Italian,Italian,1219
+2008,Civil,Italian,Foreign,548
+2008,Civil,Foreign,Unknown,4
+2008,Civil,Foreign,Italian,252
+2008,Civil,Foreign,Foreign,478
+2008,Jehovah's Witnesses,Italian,Italian,1
+2009,Other rites,Italian,Italian,3
+2009,Other rites,Italian,Foreign,1
+2009,Other rites,Foreign,Italian,1
+2009,Catholic,Italian,Unknown,2
+2009,Catholic,Italian,Italian,1211
+2009,Catholic,Italian,Foreign,45
+2009,Catholic,Foreign,Italian,18
+2009,Catholic,Foreign,Foreign,24
+2009,Civil,Unknown,Foreign,1
+2009,Civil,Italian,Italian,1162
+2009,Civil,Italian,Foreign,419
+2009,Civil,Foreign,Unknown,1
+2009,Civil,Foreign,Italian,135
+2009,Civil,Foreign,Foreign,328
+2009,Evangelical,Italian,Italian,1
+2009,Jehovah's Witnesses,Italian,Italian,6
+2009,Jehovah's Witnesses,Foreign,Italian,1
+2009,Jehovah's Witnesses,Foreign,Foreign,1
+2009,Jewish,Italian,Italian,1
+2010,Other rites,Italian,Italian,4
+2010,Other rites,Foreign,Foreign,1
+2010,Catholic,Italian,Italian,1046
+2010,Catholic,Italian,Foreign,48
+2010,Catholic,Foreign,Italian,14
+2010,Catholic,Foreign,Foreign,14
+2010,Civil,Unknown,Italian,1
+2010,Civil,Italian,Italian,1164
+2010,Civil,Italian,Foreign,344
+2010,Civil,Foreign,Italian,78
+2010,Civil,Foreign,Foreign,164
+2010,Evangelical,Italian,Italian,4
+2010,Evangelical,Italian,Foreign,2
+2010,Jehovah's Witnesses,Italian,Italian,4
+2010,Jehovah's Witnesses,Italian,Foreign,1
+2010,Jewish,Foreign,Italian,1
+2011,Other rites,Italian,Italian,2
+2011,Other rites,Foreign,Italian,1
+2011,Catholic,Italian,Italian,984
+2011,Catholic,Italian,Foreign,42
+2011,Catholic,Foreign,Italian,12
+2011,Catholic,Foreign,Foreign,17
+2011,Civil,Italian,Italian,1118
+2011,Civil,Italian,Foreign,381
+2011,Civil,Foreign,Italian,87
+2011,Civil,Foreign,Foreign,243
+2011,Evangelical,Italian,Italian,4
+2011,Evangelical,Italian,Foreign,2
+2011,Jehovah's Witnesses,Italian,Italian,8
+2011,Jehovah's Witnesses,Italian,Foreign,4
+2011,Jehovah's Witnesses,Foreign,Foreign,1
+2011,Jewish,Italian,Italian,1
+2011,Jewish,Italian,Foreign,1
+2011,Jewish,Foreign,Italian,1
+2012,Other rites,Italian,Italian,4
+2012,Other rites,Italian,Foreign,3
+2012,Other rites,Foreign,Foreign,1
+2012,Catholic,Italian,Italian,941
+2012,Catholic,Italian,Foreign,51
+2012,Catholic,Foreign,Italian,14
+2012,Catholic,Foreign,Foreign,16
+2012,Civil,Italian,Italian,1144
+2012,Civil,Italian,Foreign,469
+2012,Civil,Foreign,Italian,144
+2012,Civil,Foreign,Foreign,350
+2012,Evangelical,Italian,Italian,4
+2012,Evangelical,Italian,Foreign,1
+2012,Evangelical,Foreign,Foreign,3
+2012,Jehovah's Witnesses,Italian,Italian,7
+2012,Jehovah's Witnesses,Italian,Foreign,1
+2012,Jehovah's Witnesses,Foreign,Foreign,6
+2012,Jewish,Italian,Italian,1
+2012,Jewish,Italian,Foreign,1
+2013,Other rites,Italian,Italian,5
+2013,Other rites,Italian,Foreign,3
+2013,Other rites,Foreign,Foreign,2
+2013,Catholic,Italian,Italian,785
+2013,Catholic,Italian,Foreign,57
+2013,Catholic,Foreign,Italian,10
+2013,Catholic,Foreign,Foreign,12
+2013,Civil,Italian,Italian,1204
+2013,Civil,Italian,Foreign,436
+2013,Civil,Foreign,Italian,172
+2013,Civil,Foreign,Foreign,286
+2013,Evangelical,Italian,Italian,1
+2013,Evangelical,Italian,Foreign,1
+2013,Evangelical,Foreign,Foreign,1
+2013,Jehovah's Witnesses,Italian,Italian,13
+2013,Jehovah's Witnesses,Italian,Foreign,4
+2013,Jehovah's Witnesses,Foreign,Italian,1
+2013,Jehovah's Witnesses,Foreign,Foreign,4
+2013,Jewish,Italian,Italian,3
+2014,Other rites,Italian,Italian,5
+2014,Other rites,Italian,Foreign,2
+2014,Other rites,Foreign,Italian,1
+2014,Other rites,Foreign,Foreign,3
+2014,Catholic,Italian,Italian,837
+2014,Catholic,Italian,Foreign,49
+2014,Catholic,Foreign,Italian,10
+2014,Catholic,Foreign,Foreign,28
+2014,Civil,Italian,Italian,1089
+2014,Civil,Italian,Foreign,439
+2014,Civil,Foreign,Italian,168
+2014,Civil,Foreign,Foreign,282
+2014,Evangelical,Italian,Italian,1
+2014,Jehovah's Witnesses,Italian,Italian,7
+2014,Jehovah's Witnesses,Italian,Foreign,1
+2014,Jehovah's Witnesses,Foreign,Italian,1
+2014,Jehovah's Witnesses,Foreign,Foreign,4
+2014,Jewish,Italian,Italian,2
+2015,Other rites,Italian,Italian,9
+2015,Other rites,Italian,Foreign,1
+2015,Other rites,Foreign,Foreign,1
+2015,Catholic,Italian,Italian,731
+2015,Catholic,Italian,Foreign,36
+2015,Catholic,Foreign,Italian,12
+2015,Catholic,Foreign,Foreign,17
+2015,Civil,Italian,Italian,1149
+2015,Civil,Italian,Foreign,463
+2015,Civil,Foreign,Italian,194
+2015,Civil,Foreign,Foreign,298
+2015,Evangelical,Italian,Italian,3
+2015,Evangelical,Italian,Foreign,3
+2015,Jehovah's Witnesses,Italian,Italian,12
+2015,Jehovah's Witnesses,Italian,Foreign,1
+2015,Jehovah's Witnesses,Foreign,Foreign,7
+2015,Jewish,Italian,Italian,3
+2016,Other rites,Italian,Italian,6
+2016,Other rites,Italian,Foreign,6
+2016,Other rites,Foreign,Foreign,1
+2016,Catholic,Italian,Italian,698
+2016,Catholic,Italian,Foreign,42
+2016,Catholic,Foreign,Italian,16
+2016,Catholic,Foreign,Foreign,19
+2016,Civil,Italian,Italian,1211
+2016,Civil,Italian,Foreign,472
+2016,Civil,Foreign,Italian,161
+2016,Civil,Foreign,Foreign,251
+2016,Evangelical,Italian,Italian,1
+2016,Evangelical,Italian,Foreign,1
+2016,Evangelical,Foreign,Italian,1
+2016,Jehovah's Witnesses,Italian,Italian,10
+2016,Jehovah's Witnesses,Italian,Foreign,8
+2016,Jehovah's Witnesses,Foreign,Italian,1
+2016,Jehovah's Witnesses,Foreign,Foreign,1
+2016,Jewish,Italian,Italian,1
+2017,Other rites,Italian,Italian,7
+2017,Other rites,Italian,Foreign,3
+2017,Other rites,Foreign,Italian,1
+2017,Other rites,Foreign,Foreign,1
+2017,Catholic,Italian,Italian,625
+2017,Catholic,Italian,Foreign,40
+2017,Catholic,Foreign,Italian,16
+2017,Catholic,Foreign,Foreign,16
+2017,Civil,Italian,Italian,1154
+2017,Civil,Italian,Foreign,465
+2017,Civil,Foreign,Italian,196
+2017,Civil,Foreign,Foreign,257
+2017,Evangelical,Italian,Italian,2
+2017,Evangelical,Foreign,Italian,1
+2017,Jehovah's Witnesses,Italian,Italian,6
+2017,Jehovah's Witnesses,Italian,Foreign,1
+2017,Jehovah's Witnesses,Foreign,Italian,2
+2017,Jehovah's Witnesses,Foreign,Foreign,4
+2017,Jewish,Italian,Italian,1
+2017,Jewish,Italian,Foreign,1
+2017,Jewish,Foreign,Italian,1
+2018,Other rites,Italian,Italian,3
+2018,Other rites,Italian,Foreign,1
+2018,Catholic,Italian,Italian,614
+2018,Catholic,Italian,Foreign,33
+2018,Catholic,Foreign,Italian,18
+2018,Catholic,Foreign,Foreign,11
+2018,Civil,Italian,Italian,1272
+2018,Civil,Italian,Foreign,540
+2018,Civil,Foreign,Italian,213
+2018,Civil,Foreign,Foreign,249
+2018,Evangelical,Italian,Italian,2
+2018,Evangelical,Foreign,Foreign,1
+2018,Jehovah's Witnesses,Italian,Italian,2
+2018,Jehovah's Witnesses,Italian,Foreign,2
+2018,Jehovah's Witnesses,Foreign,Italian,2
+2018,Jehovah's Witnesses,Foreign,Foreign,2
+2018,Jewish,Italian,Italian,1
+2019,Other rites,Italian,Italian,4
+2019,Other rites,Italian,Foreign,2
+2019,Other rites,Foreign,Italian,1
+2019,Other rites,Foreign,Foreign,3
+2019,Catholic,Italian,Italian,554
+2019,Catholic,Italian,Foreign,41
+2019,Catholic,Foreign,Italian,18
+2019,Catholic,Foreign,Foreign,22
+2019,Civil,Italian,Italian,1211
+2019,Civil,Italian,Foreign,563
+2019,Civil,Foreign,Italian,243
+2019,Civil,Foreign,Foreign,280
+2019,Evangelical,Italian,Italian,1
+2019,Evangelical,Italian,Foreign,1
+2019,Evangelical,Foreign,Foreign,1
+2019,Jehovah's Witnesses,Italian,Italian,6
+2019,Jehovah's Witnesses,Italian,Foreign,4
+2019,Jehovah's Witnesses,Foreign,Foreign,4
+2020,Other rites,Italian,Italian,4
+2020,Other rites,Foreign,Italian,1
+2020,Catholic,Italian,Italian,235
+2020,Catholic,Italian,Foreign,7
+2020,Catholic,Foreign,Italian,5
+2020,Catholic,Foreign,Foreign,3
+2020,Civil,Italian,Italian,787
+2020,Civil,Italian,Foreign,278
+2020,Civil,Foreign,Italian,88
+2020,Civil,Foreign,Foreign,114
+2020,Evangelical,Italian,Italian,2
+2020,Jehovah's Witnesses,Italian,Italian,2
+2020,Jehovah's Witnesses,Italian,Foreign,1
+2020,Jehovah's Witnesses,Foreign,Italian,1
+2020,Jehovah's Witnesses,Foreign,Foreign,1

@@ -1,0 +1,61 @@
+year,ceremony_type,husband_citizenship,wife_citizenship,marriage_count
+2021,Other rites,Italian,Italian,8
+2021,Other rites,Italian,Foreign,4
+2021,Other rites,Foreign,Italian,1
+2021,Other rites,Foreign,Foreign,2
+2021,Catholic,Italian,Italian,485
+2021,Catholic,Italian,Foreign,18
+2021,Catholic,Foreign,Italian,13
+2021,Catholic,Foreign,Foreign,11
+2021,Civil,Italian,Italian,1144
+2021,Civil,Italian,Foreign,355
+2021,Civil,Foreign,Italian,123
+2021,Civil,Foreign,Foreign,116
+2021,Evangelical,Italian,Italian,1
+2021,Jehovah's Witnesses,Italian,Foreign,1
+2021,Jewish,Italian,Italian,1
+2022,Other rites,Italian,Italian,2
+2022,Other rites,Italian,Foreign,2
+2022,Other rites,Foreign,Italian,1
+2022,Other rites,Foreign,Foreign,2
+2022,Catholic,Italian,Italian,507
+2022,Catholic,Italian,Foreign,25
+2022,Catholic,Foreign,Italian,9
+2022,Catholic,Foreign,Foreign,21
+2022,Civil,Italian,Italian,1270
+2022,Civil,Italian,Foreign,391
+2022,Civil,Foreign,Italian,118
+2022,Civil,Foreign,Foreign,169
+2022,Evangelical,Italian,Italian,1
+2022,Jehovah's Witnesses,Italian,Italian,2
+2022,Jewish,Italian,Italian,1
+2023,Other rites,Italian,Italian,5
+2023,Other rites,Italian,Foreign,3
+2023,Other rites,Foreign,Italian,1
+2023,Other rites,Foreign,Foreign,1
+2023,Catholic,Italian,Italian,417
+2023,Catholic,Italian,Foreign,25
+2023,Catholic,Foreign,Italian,17
+2023,Catholic,Foreign,Foreign,19
+2023,Civil,Italian,Italian,1457
+2023,Civil,Italian,Foreign,422
+2023,Civil,Foreign,Italian,154
+2023,Civil,Foreign,Foreign,237
+2023,Jehovah's Witnesses,Italian,Italian,1
+2023,Jehovah's Witnesses,Italian,Foreign,2
+2023,Jehovah's Witnesses,Foreign,Foreign,4
+2024,Other rites,Italian,Italian,7
+2024,Other rites,Italian,Foreign,3
+2024,Catholic,Italian,Italian,402
+2024,Catholic,Italian,Foreign,26
+2024,Catholic,Foreign,Italian,16
+2024,Catholic,Foreign,Foreign,11
+2024,Civil,Italian,Italian,1270
+2024,Civil,Italian,Foreign,373
+2024,Civil,Foreign,Italian,166
+2024,Civil,Foreign,Foreign,209
+2024,Evangelical,Italian,Italian,1
+2024,Jehovah's Witnesses,Italian,Italian,4
+2024,Jehovah's Witnesses,Italian,Foreign,2
+2024,Jehovah's Witnesses,Foreign,Foreign,1
+2024,Jewish,Italian,Foreign,1

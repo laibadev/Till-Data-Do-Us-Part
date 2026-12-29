@@ -1,0 +1,8 @@
+{
+	"mcpServers": {
+		"my-mcp-server-ckan": {
+			"url": "https://ckan-mcp-server.andy-pr.workers.dev/mcp",
+			"type": "http"
+		}
+	}
+}
